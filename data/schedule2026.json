@@ -64,17 +64,17 @@
     "score": ""
   },
   {
-    "logofile": "bates",
-    "location": "vs",
-    "opponent": "Bates College",
-    "date": "Dec 6th, 3 PM",
-    "score": ""
-  },
-  {
     "logofile": "une",
     "location": "at",
     "opponent": "University of New England",
     "date": "Dec 5th, 6:30 PM",
+    "score": ""
+  },
+  {
+    "logofile": "bates",
+    "location": "vs",
+    "opponent": "Bates College",
+    "date": "Dec 6th, 3 PM",
     "score": ""
   },
   {
@@ -110,13 +110,6 @@
     "location": "at",
     "opponent": "Dartmouth College",
     "date": "Feb 6th, 8:30 PM",
-    "score": ""
-  },
-  {
-    "logofile": "unh",
-    "location": "vs",
-    "opponent": "University of New Hampshire",
-    "date": "Feb 7th, 3:00 PM",
     "score": ""
   },
   {
